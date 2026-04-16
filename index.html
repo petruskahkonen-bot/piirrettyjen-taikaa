@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Piirrettyjen taikaa</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0b1f2a;
+      color: white;
+    }
+
+    .hero {
+      height: 100vh;
+      background: url('hero.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin: 0;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .tour {
+      text-align: left;
+    }
+
+    .gig {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .btn {
+      background: gold;
+      color: black;
+      padding: 8px 14px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .video {
+      width: 100%;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Piirrettyjen taikaa</h1>
+    <p>Koko perheen konsertti</p>
+  </div>
+</section>
+
+<!-- KUVAUS -->
+<section class="section">
+  <h2>Astukaa sisään musiikin lumottuun maailmaan!</h2>
+  <p>
+    Kun Disney-taika kohtaa huippuluokan live-musiikin, syntyy konsertti,
+    jossa kaiken ikäiset saavat kokea satumaailmojen loiston uudella tavalla.
+  </p>
+  <p>
+    Solisteina Nina Tapio ja Petrus Kähkönen – äänet, jotka tunnet Pienestä
+    Merenneidosta ja Frozenista, sekä kymmenistä musikaaleista ympäri Suomen.
+  </p>
+  <p>
+    Sulje silmäsi – ja anna Netta Skogin digiharmonikan luoda ympärillesi
+    kokonainen sinfoniaorkesteri. Tätä taikaa et halua jättää kokematta!
+  </p>
+</section>
+
+<!-- VIDEO -->
+<section class="section">
+  <h2>Katso tunnelma</h2>
+  <div class="video">
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- KIERTUE -->
+<section class="section tour">
+  <h2>Kiertue</h2>
+
+  <div class="gig">
+    <span>4.10. Karkkilasali klo 14.00</span>
+    <span>Lipunmyynti tulossa</span>
+  </div>
+
+  <div class="gig">
+    <span>11.10. Riihimäen Teatteri klo 14.00</span>
+    <a class="btn" href="https://www.lippu.fi/artist/riihimaen-teatteri/piirrettyjen-taikaa-4136621/" target="_blank">Osta liput</a>
+  </div>
+
+  <div class="gig">
+    <span>17.10. Kangasala-talo klo 15.00</span>
+    <a class="btn" href="https://www.lippu.fi/artist/kangasala-talo/piirrettyjen-taikaa-4115028/" target="_blank">Osta liput</a>
+  </div>
+
+  <div class="gig">
+    <span>29.10. Louhisali, Espoo klo 18.00</span>
+    <a class="btn" href="https://www.lippu.fi/artist/espoon-kulttuurikeskus/piirrettyjen-taikaa-4132816/" target="_blank">Osta liput</a>
+  </div>
+
+  <div class="gig">
+    <span>14.11. Teatteri Provinssi, Salo klo 15.00</span>
+    <span>Lipunmyynti tulossa</span>
+  </div>
+
+  <div class="gig">
+    <span>20.11. Riihimäen Teatteri klo 19.00</span>
+    <a class="btn" href="https://www.lippu.fi/artist/riihimaen-teatteri/piirrettyjen-taikaa-4136621/" target="_blank">Osta liput</a>
+  </div>
+
+</section>
+
+</body>
+</html>
